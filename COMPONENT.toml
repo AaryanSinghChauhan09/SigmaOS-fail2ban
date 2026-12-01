@@ -1,0 +1,7 @@
+[component]
+name = "fail2ban"
+category = "security"
+engine = "intrusion_prevention"
+language = "Rust"
+stability = "stable"
+description = "SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking"
