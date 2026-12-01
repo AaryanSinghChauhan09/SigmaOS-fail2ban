@@ -1,0 +1,1 @@
+/home/aaryansinghchauhan/sigmaos-work/SigmaOS-fail2ban/target/release/sigmaos-fail2ban: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-fail2ban/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-fail2ban/src/main.rs
