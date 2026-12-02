@@ -75,11 +75,9 @@ impl Fail2Ban {
             return Err(format!("Log file not found: {}", jail.log_path));
         }
 
-        let regex = Regex::new(&jail.regex_pattern)
-            .map_err(|e| format!("Invalid regex: {}", e))?;
+        let regex = Regex::new(&jail.regex_pattern).map_err(|e| format!("Invalid regex: {}", e))?;
 
-        let file = File::open(path)
-            .map_err(|e| format!("Cannot open log: {}", e))?;
+        let file = File::open(path).map_err(|e| format!("Cannot open log: {}", e))?;
         let reader = BufReader::new(file);
 
         let now = Utc::now();
@@ -109,9 +107,17 @@ impl Fail2Ban {
             return; // Already banned
         }
 
-        log::info!("Banning {} from jail {} ({} attempts)", ip, jail.name, attempts);
+        log::info!(
+            "Banning {} from jail {} ({} attempts)",
+            ip,
+            jail.name,
+            attempts
+        );
 
-        self.banned_ips.insert(ip.to_string(), when + chrono::Duration::seconds(jail.ban_time as i64));
+        self.banned_ips.insert(
+            ip.to_string(),
+            when + chrono::Duration::seconds(jail.ban_time as i64),
+        );
         self.bans.push(BanRecord {
             ip: ip.to_string(),
             jail: jail.name.clone(),
@@ -156,7 +162,11 @@ impl Fail2Ban {
     }
 
     pub fn status_line(&self) -> String {
-        format!("fail2ban: {} jails, {} active bans", self.jails.len(), self.banned_ips.len())
+        format!(
+            "fail2ban: {} jails, {} active bans",
+            self.jails.len(),
+            self.banned_ips.len()
+        )
     }
 }
 
