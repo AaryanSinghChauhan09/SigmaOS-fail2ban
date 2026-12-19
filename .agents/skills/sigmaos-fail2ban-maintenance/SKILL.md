@@ -1,6 +1,6 @@
 ---
 name: sigmaos-fail2ban-maintenance
-description: Maintain SigmaOS-fail2ban (system): SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking
+description: "Maintain SigmaOS-fail2ban (system): SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking"
 ---
 
 # SigmaOS-fail2ban Maintenance & Parity Skill
