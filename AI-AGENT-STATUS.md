@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-fail2ban
 - **Description:** SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking
-- **Implementation:** Rust crate — 2 source file(s), ~358 LOC
+- **Implementation:** Rust — 2 source file(s), ~358 LOC + 1 shell script(s), ~77 LOC
 - **Language:** Rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(readme): correct scope — ban tracking, no firewall backend yet (2026-12-21)
+- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
