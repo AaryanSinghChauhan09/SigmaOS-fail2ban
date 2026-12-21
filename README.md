@@ -1,28 +1,36 @@
 # SigmaOS-fail2ban
 
-SigmaOS intrusion prevention system inspired by fail2ban.
+Intrusion prevention for SigmaOS — scans log files for repeated failed
+authentication attempts and tracks bans with automatic expiry.
 
-## Overview
+- **Category:** Security
+- **Language:** Rust
 
-Monitors log files for repeated failed authentication attempts, blocks offending IPs via firewall rules, and automatically unblocks after a configurable time period.
+> **Scope note:** bans are recorded in `Fail2Ban` state
+> (`banned_ips` map + `BanRecord` history); no firewall backend is
+> invoked yet — `ban_ip` logs and records the ban but does not program
+> nftables/iptables. Wiring the ban set into `SigmaOS-firewall` is the
+> next integration step.
 
-## Features
+## How it works
 
-- Log file monitoring with regex pattern matching
-- Configurable jails with retry limits and ban times
-- Automatic IP blocking and unblocking
-- Per-jail configuration (max retries, find time, ban time)
-- Status reporting and ban listing
+Each `Jail` has `log_path`, a regex with a named `(?P<ip>...)` capture,
+`max_retries`, `find_time`, `ban_time`, and `enabled`. `scan` reads the
+log once, counts per-IP regex matches, and bans IPs at/over the retry
+threshold. `check-expired` unbans records past `ban_time`.
 
-## Usage
+The CLI seeds a default `sshd` jail against `/var/log/auth.log` with
+the pattern `Failed password for .* from (?P<ip>...)`.
 
-```bash
-sigmaos-fail2ban status          # Show current status
-sigmaos-fail2ban scan            # Scan all enabled jails
-sigmaos-fail2ban ban <ip> <jail> # Manually ban an IP
-sigmaos-fail2ban unban <ip>      # Unban an IP
-sigmaos-fail2ban list-bans       # List all active bans
-sigmaos-fail2ban check-expired   # Unban expired bans
+## CLI
+
+```
+sigmaos-fail2ban status          # jails, bans, banned IPs
+sigmaos-fail2ban scan            # scan all enabled jails
+sigmaos-fail2ban ban <ip> <jail> # manual ban
+sigmaos-fail2ban unban <ip>      # manual unban
+sigmaos-fail2ban list-bans       # active ban records
+sigmaos-fail2ban check-expired   # expire stale bans
 ```
 
 ## Build & Test
@@ -30,10 +38,14 @@ sigmaos-fail2ban check-expired   # Unban expired bans
 ```sh
 cargo build
 cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
 ```
+
+Part of the SigmaOS multi-repository component ecosystem.
 
 ## See Also
 
-- [SigmaOS-pf-firewall](https://github.com/AaryanSinghChauhan09/SigmaOS-pf-firewall) — Firewall management
-- [SigmaOS-security-hardening](https://github.com/AaryanSinghChauhan09/SigmaOS-security-hardening) — Security hardening profiles
-- [SigmaOS-audit-log](https://github.com/AaryanSinghChauhan09/SigmaOS-audit-log) — Audit logging
+- [SigmaOS-firewall](https://github.com/AaryanSinghChauhan09/SigmaOS-firewall) — nftables/ufw/firewalld rules (ban enforcement target)
+- [SigmaOS-security-hardening](https://github.com/AaryanSinghChauhan09/SigmaOS-security-hardening) — security hardening profiles
+- [SigmaOS-audit-log](https://github.com/AaryanSinghChauhan09/SigmaOS-audit-log) — audit logging
