@@ -6,7 +6,7 @@ SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP
 
 SigmaOS-fail2ban is a SigmaOS component. **Language:** Rust · **Stability:** stable · **Category:** security
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-fail2ban`
 
 **Depends on:** (none)
 

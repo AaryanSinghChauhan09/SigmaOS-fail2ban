@@ -6,5 +6,9 @@ language = "Rust"
 stability = "stable"
 description = "SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking"
 
+[contract]
+provides = ["sigmaos-fail2ban"]
+depends_on = []
+
 [maturity]
 status = "implemented"
