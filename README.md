@@ -46,6 +46,6 @@ Part of the SigmaOS multi-repository component ecosystem.
 
 ## See Also
 
-- [SigmaOS-firewall](https://github.com/AaryanSinghChauhan09/SigmaOS-firewall) — nftables/ufw/firewalld rules (ban enforcement target)
+- [SigmaOS-firewall](https://github.com/AaryanSinghChauhan09/SigmaOS-firewall) — nftables/ufw/firewalld rules (ban enforcement target) — ufw/nftables rule validator and safe-default policy generator for SigmaOS
 - [SigmaOS-security-hardening](https://github.com/AaryanSinghChauhan09/SigmaOS-security-hardening) — security hardening profiles
 - [SigmaOS-audit-log](https://github.com/AaryanSinghChauhan09/SigmaOS-audit-log) — audit logging
