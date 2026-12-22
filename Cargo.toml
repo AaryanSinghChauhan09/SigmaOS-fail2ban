@@ -3,7 +3,7 @@ name = "sigmaos-fail2ban"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS fail2ban-inspired intrusion prevention system"
+description = "SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking"
 
 [lib]
 name = "sigmaos_fail2ban"
