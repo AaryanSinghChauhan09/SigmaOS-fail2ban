@@ -11,4 +11,4 @@ provides = ["sigmaos-fail2ban"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
