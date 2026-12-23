@@ -3,6 +3,7 @@ name = "sigmaos-fail2ban"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-fail2ban"
 description = "SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking"
 
 [lib]
