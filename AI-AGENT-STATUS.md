@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-fail2ban
-- **Description:** SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking
+- **Description:** Fail2ban-inspired intrusion prevention system with log monitoring and IP blocking
 - **Implementation:** Rust — 2 source file(s), ~358 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1

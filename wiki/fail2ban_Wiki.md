@@ -1,6 +1,6 @@
 # SigmaOS-fail2ban Component Wiki
 
-SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking
+Fail2ban-inspired intrusion prevention system with log monitoring and IP blocking
 
 ## Overview
 

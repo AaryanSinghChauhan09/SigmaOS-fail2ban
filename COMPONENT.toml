@@ -4,7 +4,7 @@ category = "Security"
 engine = "intrusion_prevention"
 language = "rust"
 stability = "stable"
-description = "SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking"
+description = "Fail2ban-inspired intrusion prevention system with log monitoring and IP blocking"
 license = "GPL-3.0-or-later"
 
 [contract]

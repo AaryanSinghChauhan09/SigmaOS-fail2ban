@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-fail2ban` code, tests, manifests, or 
 |-------|-------|
 | **Name** | `SigmaOS-fail2ban` |
 | **Kebab** | `fail2ban` |
-| **Description** | SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking |
+| **Description** | Fail2ban-inspired intrusion prevention system with log monitoring and IP blocking |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | security |

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking
+- **Description:** Fail2ban-inspired intrusion prevention system with log monitoring and IP blocking
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `fail2ban` · Version `0.1.0` · Kind `-fail2ban` · Category `security`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

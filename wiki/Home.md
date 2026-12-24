@@ -1,10 +1,10 @@
 # SigmaOS-fail2ban
 
-SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking
+Fail2ban-inspired intrusion prevention system with log monitoring and IP blocking
 
 ## Overview
 
-`SigmaOS-fail2ban` — SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking. It follows the fleet-wide
+`SigmaOS-fail2ban` — Fail2ban-inspired intrusion prevention system with log monitoring and IP blocking. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
